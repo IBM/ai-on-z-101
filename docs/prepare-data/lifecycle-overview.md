@@ -1,5 +1,5 @@
 ---
-title: AI Lifecycle on IBM Z - End-to-End Workflow Overview
+title: Overview
 description: Understand the complete AI lifecycle on IBM Z from data preparation and model training to deployment, serving, and governance.
 ---
 

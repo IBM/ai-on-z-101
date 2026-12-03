@@ -1,5 +1,5 @@
 ---
-title: AI Governance & Model Lifecycle Management - IBM Z
+title: AI Governance
 description: Enterprise AI governance, monitoring, drift detection, and compliance on IBM Z using watsonx.governance and MLz.
 ---
 

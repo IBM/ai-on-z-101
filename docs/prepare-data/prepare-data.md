@@ -1,5 +1,5 @@
 ---
-title: Prepare Data for AI & Machine Learning - IBM Z
+title: Prepare Data
 description: Data preparation tools and strategies for IBM Z including IBM Data Gate, watsonx.data, Open Data Analytics, and Db2.
 ---
 

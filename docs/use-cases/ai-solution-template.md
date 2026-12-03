@@ -111,6 +111,10 @@ Additional AI solution patterns for IBM Z — covering generative AI, fraud dete
 
     See a full end-to-end solution blueprint — Advanced Credit Card Fraud Detection using an XGBoost and BERT ensemble on IBM z17.
 
+- **[Authorized Push Payment (APP)](app-fraud-detection.md)**
+
+    See a full end-to-end solution blueprint — detecting APP fraud with an LSTM model, Triton Inference Server, and IBM Telum acceleration on IBM Z.
+
 - **[Use Cases Overview](overview.md)**
 
     Understand the three AI entry points — Turnkey Solution, Select a Model, and Build Your Own — to identify the approach that best fits your organization.
