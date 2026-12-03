@@ -1,11 +1,11 @@
 ---
-title: Build & Train AI Models for IBM Z
+title: Build & Train Models
 description: Build machine learning, deep learning, and foundation models for IBM Z using watsonx.ai, PyTorch, TensorFlow, and open-source frameworks.
 ---
 
-# Build Models { #overview }
+# Build & Train Models { #overview }
 
-## Build Models
+## Build & Train Models
 
 
 This stage focuses on developing the models that power AI applications. Activities may include building traditional machine learning or deep learning models, or selecting and serving a pre-built foundation model. IBM Z supports many of the tools and frameworks commonly used by AI practitioners, with hardware acceleration available through the Telum on-chip AI accelerator for supported workloads.

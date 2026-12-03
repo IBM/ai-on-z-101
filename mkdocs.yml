@@ -15,12 +15,13 @@ nav:
   - Use Cases:
       - Overview: use-cases/overview.md
       - Advanced Credit Card Fraud Detection: use-cases/use-cases.md
+      - Authorized Push Payment (APP): use-cases/app-fraud-detection.md
       - Solution Blueprints: use-cases/ai-solution-template.md
       - Non-Business Use Cases: use-cases/business-use-cases.md
   - AI Lifecycle:
       - Overview: prepare-data/lifecycle-overview.md
       - Prepare Data: prepare-data/prepare-data.md
-      - Build Models: build-model/build-model.md
+      - Build & Train Models: build-model/build-model.md
       - Deploy Models: deploy-models/deploy-models.md
       - Serve Model: serve-model/serve-model.md
       - AI Governance: ai-governance/ai-governance.md
@@ -34,6 +35,7 @@ nav:
       - Hardware: products-tools/hardware-solutions.md
       - Turnkey & ISV Solutions: products-tools/turnkey-solutions.md
   - Resources & Contacts: getting-help/terminology.md
+  - Feedback: feedback.md
 
 ## DO NOT CHANGE BELOW THIS LINE
 
