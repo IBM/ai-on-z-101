@@ -90,7 +90,7 @@ Once you've identified your entry point, explore the [AI Lifecycle](../prepare-d
 
     See a full end-to-end solution blueprint — detecting APP fraud with an LSTM model, Triton Inference Server, and IBM Telum acceleration on IBM Z.
 
-- **[Solution Blueprints](ai-solution-template.md)**
+- **[Additional Solution Blueprints](ai-solution-template.md)**
 
     Explore more AI solution patterns covering generative AI, fraud detection, credit risk, health insurance claims, data preprocessing, and anti-money laundering.
 
