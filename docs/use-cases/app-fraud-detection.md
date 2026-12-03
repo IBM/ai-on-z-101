@@ -124,7 +124,7 @@ The solution template includes the following components and capabilities.
 
 <div class="grid cards clickable-cards" markdown>
 
-- **[Solution Blueprints](ai-solution-template.md)**
+- **[Additional Solution Blueprints](ai-solution-template.md)**
 
     Explore more AI solution patterns covering generative AI, fraud detection, credit risk, health insurance claims, data preprocessing, and anti-money laundering — all with working code.
 
