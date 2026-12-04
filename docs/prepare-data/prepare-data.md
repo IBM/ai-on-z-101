@@ -40,7 +40,7 @@ Data preparation is typically performed by **Data Engineers** and **Data Scienti
 
 Your starting point depends on where your data resides, how much preparation is required, and how your team prefers to work. Select a scenario to expand guidance.
 
-??? note "Preparing Historical Data for Model Training · PMML / ONNX<br><span class='accordion-sub'>Your data science team already uses cloud, data lake, or x86-based tooling to prepare historical training data, and you plan to deploy the trained model on IBM Z.</span>"
+??? note "Preparing data and training off-platform, then moving the model to IBM Z · PMML / ONNX<br><span class='accordion-sub'>Your data science team already uses cloud, data lake, or x86-based tooling to prepare historical training data, and you plan to deploy the trained model on IBM Z.</span>"
 
     Your data science team already uses cloud, data lake, or x86-based tooling to prepare historical training data, and you plan to deploy the trained model on IBM Z.
 
@@ -50,11 +50,11 @@ Your starting point depends on where your data resides, how much preparation is 
 
     *Note: Preparing data and building models off-platform is a practical approach. IBM Z is designed to deliver the greatest AI value when models are deployed and served on-platform, where they co-locate with enterprise data, business applications, and high-volume transactions.*
 
-??? note "Starting a POC or Demo · IBM Synthetic Data Sets<br><span class='accordion-sub'>You don't have access to production data yet, or you want to move quickly without data privacy concerns.</span>"
+??? note "Starting a POC or demo without production data · IBM Synthetic Data Sets<br><span class='accordion-sub'>You don't have access to production data yet, or you want to move quickly without data privacy concerns.</span>"
 
-    You don't have access to production data yet, or you want to move quickly without data privacy concerns. IBM Synthetic Data Sets are currently available for three use cases: banking, AML, and insurance.
+    You don't have access to production data yet, or you want to move quickly without data privacy concerns. [IBM Synthetic Data Sets](../products-tools/data-analytics.md#synthetic-data-sets) are currently available for three use cases: banking, Anti-Money Laundering (AML), and insurance.
 
-    **→ Start with [IBM Synthetic Data Sets](../products-tools/data-analytics.md#synthetic-data-sets).** Pre-built, realistic datasets help you build, test, and validate models without waiting for production data access.
+    **→ Start with IBM Synthetic Data Sets.** Pre-built, realistic datasets help you build, test, and validate models without waiting for production data access.
 
     *Common approach:* Use synthetic data as a standalone starting point to develop and validate a model, then retrain with production data when it becomes available. Synthetic data can also be used to augment an existing real dataset when more training examples are needed to improve model accuracy — whether you train on-platform or off-platform.
 
@@ -74,7 +74,7 @@ Your starting point depends on where your data resides, how much preparation is 
 
     *Common approach:* Use pandas and scikit-learn pipelines to cleanse, transform, and engineer features from Db2 data, keeping all processing on-platform without exporting data to an external environment.
 
-??? note "Unified MLOps Platform · Red Hat OpenShift AI<br><span class='accordion-sub'>Multiple teams need shared workspaces, automated pipelines, model management, deployment, and governance across the AI lifecycle.</span>"
+??? note "Sharing data preparation, pipelines, and models across teams · Red Hat OpenShift AI<br><span class='accordion-sub'>Multiple teams need shared workspaces, automated pipelines, model management, deployment, and governance across the AI lifecycle.</span>"
 
     Multiple teams need shared workspaces, automated pipelines, model management, deployment, and governance across the AI lifecycle.
 
@@ -82,7 +82,7 @@ Your starting point depends on where your data resides, how much preparation is 
 
     *Common approach:* Use Red Hat OpenShift AI in an existing cloud, x86, or OpenShift environment for data preparation and model development, then deploy models to IBM Z for production inference. Teams already using OpenShift AI can extend existing workflows and tooling to IBM Z.
 
-    *Note: Data preparation can be performed with Red Hat OpenShift AI on IBM Z. Organizations focused primarily on on-platform data preparation may also consider [IBM Z Platform for Apache Spark](../products-tools/data-analytics.md#apache-spark) or [Python AI Toolkit for IBM z/OS](../products-tools/ai-frameworks.md#python-ai-toolkit).*
+    *Note: Data preparation can be performed with Red Hat OpenShift AI on IBM Z, using Jupyter notebooks for interactive data exploration and transformation. Organizations focused primarily on on-platform data preparation may also consider [IBM Z Platform for Apache Spark](../products-tools/data-analytics.md#apache-spark) or [Python AI Toolkit for IBM z/OS](../products-tools/ai-frameworks.md#python-ai-toolkit).*
 
 ## Next Steps { #next-step }
 

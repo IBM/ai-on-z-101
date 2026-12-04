@@ -11,7 +11,7 @@ This page covers the open-source frameworks and IBM-optimized libraries you use 
 
 ??? note "AI Toolkit for IBM Z and IBM LinuxONE"
 
-    **AI Lifecycle:** [Build & Train Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md) · [Serve Model](../serve-model/serve-model.md)
+    **AI Lifecycle:** [Build & Train Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md) · [Serve Models](../serve-model/serve-model.md)
 
     The AI Toolkit for IBM Z and IBM LinuxONE is a family of popular open-source AI frameworks across various phases of the AI lifecycle, along with IBM Elite Support, adapted and optimized for IBM Z hardware.
 

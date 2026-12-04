@@ -23,7 +23,7 @@ This page covers **Pathway 1**. For Pathways 2 and 3, see the [AI Lifecycle](../
 
 ## IBM SQL Data Insights Pro { #sql-data-insights }
 
-**AI Lifecycle:** [Prepare Data](../prepare-data/prepare-data.md) · [Deploy Models](../deploy-models/deploy-models.md) · [Serve Model](../serve-model/serve-model.md)
+**AI Lifecycle:** [Prepare Data](../prepare-data/prepare-data.md) · [Deploy Models](../deploy-models/deploy-models.md) · [Serve Models](../serve-model/serve-model.md)
 
 ### What is SQL Data Insights Pro?
 
