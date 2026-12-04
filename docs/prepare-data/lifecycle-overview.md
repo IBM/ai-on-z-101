@@ -15,7 +15,7 @@ IBM offers a broad set of AI technologies for IBM Z. Many products support more 
 
     Clean, transform, and engineer features to prepare data for AI models.
 
-- **[Build Models](../build-model/build-model.md)**
+- **[Build & Train Models](../build-model/build-model.md)**
 
     Build traditional ML and deep learning models on IBM Z or hybrid cloud, wherever your investments are.
 
@@ -60,7 +60,7 @@ Explore which products and tools support each stage of the AI lifecycle across *
 <tr>
   <th>Product</th>
   <th>Prepare Data</th>
-  <th>Build Models</th>
+  <th>Build & Train Models</th>
   <th>Deploy Models</th>
   <th>Serve Model</th>
   <th>AI Governance</th>
@@ -96,7 +96,7 @@ Explore which products and tools support each stage of the AI lifecycle across *
 </tr>
 <tr>
   <td><a href="../../products-tools/ai-frameworks/#python-ai-toolkit">Python AI Toolkit for z/OS</a></td>
-  <td></td><td class="lc-col2"></td><td class="lc-col3"><span class="lc-star-light">★</span></td><td></td><td></td>
+  <td class="lc-col1"></td><td class="lc-col2"></td><td></td><td></td><td></td>
   <td>Yes</td><td>—</td>
 </tr>
 <tr>

@@ -46,11 +46,11 @@ Your starting point depends on the type of model you're building. The three path
 
 You are working with structured or tabular data and need models such as classification, regression, or forecasting systems.
 
-??? note "Full lifecycle management on z/OS · Machine Learning for IBM z/OS<br><span class='accordion-sub'>You want model development, training, management, and scoring integrated directly into the z/OS environment without containerization.</span>"
+??? note "Full lifecycle management on z/OS · Machine Learning for IBM z/OS<br><span class='accordion-sub'>You want model development, training, management, and scoring integrated natively into the z/OS environment.</span>"
 
-    **→ Use [Machine Learning for IBM z/OS (MLz)](../products-tools/ai-platforms.md#mlz).** Machine Learning for IBM z/OS provides a z/OS-native environment covering the full lifecycle — from training in Jupyter Notebooks to deploying scoring endpoints. Machine Learning for IBM z/OS also includes explainability features, such as pre- and post-processing support, to help build trustworthy AI models.
+    **→ Use [Machine Learning for IBM z/OS (MLz)](../products-tools/ai-platforms.md#mlz).** Machine Learning for IBM z/OS provides a z/OS-native environment supporting the machine learning lifecycle, from model development and training using Jupyter Notebooks to deploying scoring endpoints. MLz also includes explainability features to help build trustworthy AI models, as well as support for built-in pre-processing and post-processing in your inference pipelines.
 
-    *Common approach:* Develop and train models in Machine Learning for IBM z/OS Jupyter Notebooks → Deploy using Machine Learning for IBM z/OS → Expose as scoring endpoints (CICS, IMS, REST API, or batch) for z/OS applications.
+    *Common approach:* Develop and train models using MLz Jupyter Notebooks → Deploy using Machine Learning for IBM z/OS → Expose scoring endpoints through CICS, IMS, REST APIs, WOLA, or batch integration for z/OS applications.
 
 ??? note "Training traditional ML models on IBM Z · IBM Z Accelerated SnapML<br><span class='accordion-sub'>You need to train classical ML models on IBM Z using a library optimized for the platform.</span>"
 
@@ -60,7 +60,7 @@ You are working with structured or tabular data and need models such as classifi
 
 ??? note "Python notebooks and scikit-learn on z/OS · Python AI Toolkit for IBM z/OS<br><span class='accordion-sub'>You prefer Python and want to train models using familiar libraries such as scikit-learn, XGBoost, pandas, and NumPy, running natively on z/OS.</span>"
 
-    **→ Use the [Python AI Toolkit for IBM z/OS](../products-tools/ai-frameworks.md#python-ai-toolkit).** Provides a curated Python runtime with data science libraries that run natively on z/OS, close to enterprise data sources. Available as a container through the [AI Toolkit for IBM Z and IBM LinuxONE](../products-tools/ai-frameworks.md#ai-toolkit) via the IBM Container Registry (ICR).
+    **→ Use the [Python AI Toolkit for IBM z/OS](../products-tools/ai-frameworks.md#python-ai-toolkit).** Provides a curated set of AI and machine learning Python packages that run natively on z/OS, close to enterprise data sources. Packages are installed with pip from an IBM-hosted repository, and IBM support is available through IBM Shopz.
 
     *Common approach:* Explore data in Jupyter Notebooks → Train with scikit-learn or XGBoost → Export to [PMML](../products-tools/model-formats.md#pmml) → Deploy.
 

@@ -11,7 +11,7 @@ IBM Z Platform for Apache Spark handles large-scale data preparation and analyti
 
 ??? note "IBM Z Platform for Apache Spark"
 
-    **AI Lifecycle:** [Prepare Data](../prepare-data/prepare-data.md) · [Build Models](../build-model/build-model.md)
+    **AI Lifecycle:** [Prepare Data](../prepare-data/prepare-data.md) · [Build & Train Models](../build-model/build-model.md)
 
     #### Overview: What is zSpark and Who Is It For?
 

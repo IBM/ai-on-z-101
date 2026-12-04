@@ -11,7 +11,7 @@ This page covers the platforms that manage the AI lifecycle on IBM Z, from model
 
 ??? note "Machine Learning for IBM z/OS (MLz)"
 
-    **AI Lifecycle:** [Build Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md) · [Serve Model](../serve-model/serve-model.md) · [AI Governance](../ai-governance/ai-governance.md)
+    **AI Lifecycle:** [Build & Train Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md) · [Serve Model](../serve-model/serve-model.md) · [AI Governance](../ai-governance/ai-governance.md)
 
     Machine Learning for IBM z/OS (MLz) is IBM's transactional AI platform for IBM Z, providing an integrated environment to deploy, serve, monitor, and govern AI models close to mission-critical applications, transactions, and data. MLz also supports a train anywhere approach, allowing models to be developed on IBM Z or in external environments and then deployed for scoring.
 
@@ -139,7 +139,7 @@ This page covers the platforms that manage the AI lifecycle on IBM Z, from model
 
 ??? note "watsonx.ai"
 
-    **AI Lifecycle:** [Prepare Data](../prepare-data/prepare-data.md) · [Build Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md)
+    **AI Lifecycle:** [Prepare Data](../prepare-data/prepare-data.md) · [Build & Train Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md)
 
     IBM watsonx.ai is IBM's AI studio for building, training, tuning, evaluating, and deploying AI models. It supports both traditional machine learning and generative AI workloads in a single environment.
 
