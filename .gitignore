@@ -5,3 +5,6 @@
 .vscode/settings.json
 .vscode/targets.log
 site/
+.venv/
+__pycache__/
+*.pyc

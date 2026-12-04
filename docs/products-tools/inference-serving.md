@@ -11,7 +11,7 @@ Once a model is deployed, these are the runtimes that handle inference requests.
 
 ??? note "IBM Z Accelerated for Triton Inference Server"
 
-    **AI Lifecycle:** [Serve Model](../serve-model/serve-model.md)
+    **AI Lifecycle:** [Serve Models](../serve-model/serve-model.md)
 
     IBM Z Accelerated for Triton Inference Server is a model server open-sourced by NVIDIA. IBM Z Accelerated for Triton Inference Server's primary business value lies in its ability to standardize enterprise AI deployment by running models from any framework — such as IBM Z Accelerated for PyTorch, IBM Z Accelerated for TensorFlow, or ONNX Runtime — on a single, unified platform. By maximizing hardware utilization through dynamic batching and concurrent model execution, it significantly cuts compute costs while delivering low-latency predictions. This flexibility and resource efficiency streamline MLOps workflows, allowing teams to scale high-throughput AI services in production without maintaining fragmented infrastructure.
 
@@ -54,7 +54,7 @@ Once a model is deployed, these are the runtimes that handle inference requests.
 
 ??? note "IBM Z Accelerated Serving for TensorFlow"
 
-    **AI Lifecycle:** [Serve Model](../serve-model/serve-model.md)
+    **AI Lifecycle:** [Serve Models](../serve-model/serve-model.md)
 
     With IBM Z Accelerated Serving for TensorFlow, you can expose REST and gRPC endpoints for model inference requests, supporting high-throughput, low-latency inference serving on IBM Z for IBM Z Accelerated for TensorFlow models.
 
@@ -68,7 +68,7 @@ Once a model is deployed, these are the runtimes that handle inference requests.
 
 ??? note "Red Hat AI Inference Server"
 
-    **AI Lifecycle:** [Serve Model](../serve-model/serve-model.md)
+    **AI Lifecycle:** [Serve Models](../serve-model/serve-model.md)
 
     Red Hat AI Inference Server is Red Hat's enterprise supported model serving platform for large language models and foundation models. It is built on vLLM and designed to run standalone or on top of Red Hat OpenShift. The platform provides an OpenAI compatible API, allowing applications built for OpenAI interfaces to connect with minimal changes. It is intended for platform teams and machine learning engineers who need to run LLM inference in production using a supported runtime with a defined release lifecycle and operational tooling. On IBM Z and LinuxONE, Red Hat AI Inference Server enables production deployment of generative AI workloads, including support for Spyre accelerated workloads on IBM z17.
 

@@ -23,7 +23,7 @@ nav:
       - Prepare Data: prepare-data/prepare-data.md
       - Build & Train Models: build-model/build-model.md
       - Deploy Models: deploy-models/deploy-models.md
-      - Serve Model: serve-model/serve-model.md
+      - Serve Models: serve-model/serve-model.md
       - AI Governance: ai-governance/ai-governance.md
   - Products & Tools:
       - Overview: products-tools/overview.md

@@ -11,7 +11,7 @@ This page covers the platforms that manage the AI lifecycle on IBM Z, from model
 
 ??? note "Machine Learning for IBM z/OS (MLz)"
 
-    **AI Lifecycle:** [Build & Train Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md) · [Serve Model](../serve-model/serve-model.md) · [AI Governance](../ai-governance/ai-governance.md)
+    **AI Lifecycle:** [Build & Train Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md) · [Serve Models](../serve-model/serve-model.md) · [AI Governance](../ai-governance/ai-governance.md)
 
     Machine Learning for IBM z/OS (MLz) is IBM's transactional AI platform for IBM Z, providing an integrated environment to deploy, serve, monitor, and govern AI models close to mission-critical applications, transactions, and data. MLz also supports a train anywhere approach, allowing models to be developed on IBM Z or in external environments and then deployed for scoring.
 
@@ -55,7 +55,7 @@ This page covers the platforms that manage the AI lifecycle on IBM Z, from model
 
     Import models trained externally — in watsonx.ai, Linux-based environments, or any tool that exports PMML or ONNX — and deploy them on z/OS without redesigning the surrounding application. MLz manages versioning and the full deployment lifecycle from a single interface.
 
-    **Serve Model**
+    **Serve Models**
 
     Model scoring integrates directly with CICS, IMS, and batch workloads. Inference runs at the point of transaction — no data movement, no external round-trip, no added latency. The Telum AI Accelerator and zIIP specialty engines handle high-volume inference without consuming general-purpose CPU capacity.
 
@@ -73,7 +73,7 @@ This page covers the platforms that manage the AI lifecycle on IBM Z, from model
 
 ??? note "AI Optimizer for IBM Z and LinuxONE"
 
-    **AI Lifecycle:** [Deploy Models](../deploy-models/deploy-models.md) · [Serve Model](../serve-model/serve-model.md)
+    **AI Lifecycle:** [Deploy Models](../deploy-models/deploy-models.md) · [Serve Models](../serve-model/serve-model.md)
 
     AI Optimizer for IBM Z and LinuxONE is an all-in-one inferencing stack designed to simplify the deployment, management, routing, and monitoring of AI workloads on IBM Z. Delivered as a single software appliance, the solution combines the operating system, curated AI models, container runtime, observability tooling, and management interfaces into a single pre-configured environment.
 

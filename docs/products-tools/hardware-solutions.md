@@ -7,6 +7,8 @@ description: Real-time on-chip AI acceleration on IBM Telum, Telum II, and IBM S
 
 Telum and Spyre are the two AI accelerators available with IBM Z. Telum has an on-chip AI accelerator, designed for real-time inference on traditional ML and deep learning models. Spyre Accelerator for IBM Z is a separate card-based accelerator built for small decoder model workloads.
 
+<div id="telum"></div>
+
 ??? note "IBM Integrated Accelerator for AI (Telum)"
 
     #### What is the IBM Integrated Accelerator for AI?
@@ -101,9 +103,11 @@ Telum and Spyre are the two AI accelerators available with IBM Z. Telum has an o
 
     [IBM Telum processor website →](https://www.ibm.com/products/z/telum)
 
+<div id="spyre"></div>
+
 ??? note "IBM Spyre Accelerator"
 
-    **AI Lifecycle:** [Deploy Models](../deploy-models/deploy-models.md) · [Serve Model](../serve-model/serve-model.md)
+    **AI Lifecycle:** [Deploy Models](../deploy-models/deploy-models.md) · [Serve Models](../serve-model/serve-model.md)
 
     The IBM Spyre Accelerator is an AI accelerator for IBM z17 designed to support generative AI and foundation model inference on IBM Z. It provides additional AI compute for workloads that require larger models and higher throughput than traditional transactional AI use cases.
 

@@ -23,7 +23,7 @@ IBM offers a broad set of AI technologies for IBM Z. Many products support more 
 
     Convert, optimize, and deploy your model into a production environment on IBM Z.
 
-- **[Serve Model](../serve-model/serve-model.md)**
+- **[Serve Models](../serve-model/serve-model.md)**
 
     Run trained models in production inference environments where they can process requests, generate predictions, and support operational workloads.
 
@@ -62,7 +62,7 @@ Explore which products and tools support each stage of the AI lifecycle across *
   <th>Prepare Data</th>
   <th>Build & Train Models</th>
   <th>Deploy Models</th>
-  <th>Serve Model</th>
+  <th>Serve Models</th>
   <th>AI Governance</th>
   <th>IBM z/OS</th>
   <th>Linux on Z</th>
