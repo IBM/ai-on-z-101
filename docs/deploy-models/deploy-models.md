@@ -56,9 +56,9 @@ Traditional ML models (classification, regression, recommendation, forecasting) 
 
 ??? note "Full lifecycle on z/OS · Machine Learning for IBM z/OS<br><span class='accordion-sub'>You want model importing, deployment, scoring endpoints, explainability, and lifecycle management fully integrated into the z/OS environment.</span>"
 
-    **→ Use [Machine Learning for IBM z/OS (MLz)](../products-tools/ai-platforms.md#mlz).** Machine Learning for IBM z/OS is the primary deployment and scoring platform for traditional ML models on z/OS, supporting PMML imports from any training tool and exposing REST and CICS/IMS native scoring endpoints.
+    **→ Use [Machine Learning for IBM z/OS (MLz)](../products-tools/ai-platforms.md#mlz).** Machine Learning for IBM z/OS is the primary deployment and scoring platform for traditional machine learning models on z/OS. MLz supports importing and deploying supported model types, including [PMML](../products-tools/model-formats.md#pmml) and [ONNX](../products-tools/model-formats.md#onnx) models, and exposing scoring services through REST APIs, WOLA, and native CICS/IMS integration.
 
-    *Common approach:* Build or import model (from any tool that exports PMML) → Import into Machine Learning for IBM z/OS → Deploy as a scoring endpoint co-located with z/OS applications.
+    *Common approach:* Build or import supported model formats (such as PMML or ONNX), where applicable → Deploy models as scoring endpoints → Integrate with z/OS applications through REST APIs, WOLA, or native CICS/IMS integration.
 
 ### Deploying Deep Learning Models and Encoder LLMs (Telum On-Chip Accelerator) { #deep-learning }
 

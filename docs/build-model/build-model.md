@@ -60,7 +60,7 @@ You are working with structured or tabular data and need models such as classifi
 
 ??? note "Python notebooks and scikit-learn on z/OS · Python AI Toolkit for IBM z/OS<br><span class='accordion-sub'>You prefer Python and want to train models using familiar libraries such as scikit-learn, XGBoost, pandas, and NumPy, running natively on z/OS.</span>"
 
-    **→ Use the [Python AI Toolkit for IBM z/OS](../products-tools/ai-frameworks.md#python-ai-toolkit).** Provides a curated Python runtime with data science libraries that run natively on z/OS, close to enterprise data sources. Available as a container through the [AI Toolkit for IBM Z and IBM LinuxONE](../products-tools/ai-frameworks.md#ai-toolkit) via the IBM Container Registry (ICR).
+    **→ Use the [Python AI Toolkit for IBM z/OS](../products-tools/ai-frameworks.md#python-ai-toolkit).** Provides a curated set of AI and machine learning Python packages that run natively on z/OS, close to enterprise data sources. Packages are installed with pip from an IBM-hosted repository, and IBM support is available through IBM Shopz.
 
     *Common approach:* Explore data in Jupyter Notebooks → Train with scikit-learn or XGBoost → Export to [PMML](../products-tools/model-formats.md#pmml) → Deploy.
 

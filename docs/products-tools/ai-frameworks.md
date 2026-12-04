@@ -11,7 +11,7 @@ This page covers the open-source frameworks and IBM-optimized libraries you use 
 
 ??? note "AI Toolkit for IBM Z and IBM LinuxONE"
 
-    **AI Lifecycle:** [Build Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md) · [Serve Model](../serve-model/serve-model.md)
+    **AI Lifecycle:** [Build & Train Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md) · [Serve Model](../serve-model/serve-model.md)
 
     The AI Toolkit for IBM Z and IBM LinuxONE is a family of popular open-source AI frameworks across various phases of the AI lifecycle, along with IBM Elite Support, adapted and optimized for IBM Z hardware.
 
@@ -49,7 +49,7 @@ This page covers the open-source frameworks and IBM-optimized libraries you use 
 
 ??? note "IBM Z Accelerated SnapML"
 
-    **AI Lifecycle:** [Prepare Data](../prepare-data/prepare-data.md) · [Build Models](../build-model/build-model.md)
+    **AI Lifecycle:** [Prepare Data](../prepare-data/prepare-data.md) · [Build & Train Models](../build-model/build-model.md)
 
     IBM Z Accelerated SnapML is an IBM library developed and maintained by IBM Research that provides high-speed training and inference of popular machine learning models. It is fully compatible with the scikit-learn Python API and addresses the core ML needs of data scientists: speed, resource efficiency, accuracy, and scalability to TB-scale datasets.
 
@@ -99,7 +99,7 @@ This page covers the open-source frameworks and IBM-optimized libraries you use 
 
 ??? note "IBM Z Accelerated for TensorFlow"
 
-    **AI Lifecycle:** [Build Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md)
+    **AI Lifecycle:** [Build & Train Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md)
 
     IBM Z Accelerated for TensorFlow is a popular machine learning and artificial intelligence framework open-sourced by Google. It provides an end-to-end ecosystem of tools, libraries, and community resources that allow developers to design, train, and deploy deep learning models. Built around the concept of multidimensional data arrays known as "tensors," IBM Z Accelerated for TensorFlow excels at complex tasks such as computer vision, natural language processing, and predictive analytics.
 
@@ -117,7 +117,7 @@ This page covers the open-source frameworks and IBM-optimized libraries you use 
 
 ??? note "IBM Z Accelerated for PyTorch"
 
-    **AI Lifecycle:** [Build Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md)
+    **AI Lifecycle:** [Build & Train Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md)
 
     IBM Z Accelerated for PyTorch is one of the most popular open source AI frameworks in the world that provides a flexible platform for building deep learning models. Released by Facebook's AI Research lab in 2016, IBM Z Accelerated for PyTorch allows developers to create and modify models easily through its dynamic structure, which offers immediate feedback. This adaptability makes it particularly appealing for researchers and developers who want to experiment with new ideas.
 
@@ -147,7 +147,7 @@ This page covers the open-source frameworks and IBM-optimized libraries you use 
 
 ??? note "Python AI Toolkit for IBM z/OS"
 
-    **AI Lifecycle:** [Prepare Data](../prepare-data/prepare-data.md) · [Build Models](../build-model/build-model.md) · [Deploy Models](../deploy-models/deploy-models.md)
+    **AI Lifecycle:** [Prepare Data](../prepare-data/prepare-data.md) · [Build & Train Models](../build-model/build-model.md)
 
     The Python AI Toolkit for IBM z/OS is a collection of open source Python packages designed to support AI and machine learning workloads on z/OS. It is built on top of IBM Open Enterprise SDK for Python, which provides the underlying Python runtime for z/OS — including the interpreter, standard libraries, and platform integration. The Python AI Toolkit for IBM z/OS extends that foundation with a curated set of AI and machine learning packages. Rather than pulling packages directly from the public Python ecosystem, the toolkit provides a tested and curated distribution through an IBM hosted PyPI style repository — giving organizations a trusted, enterprise-vetted source for AI packages that have been validated for z/OS compatibility and scanned for security vulnerabilities. Packages can be installed and managed using pip, the standard Python package manager, making the experience consistent with how teams already work in other Python environments. IBM support for the toolkit is available through IBM Shopz.
 

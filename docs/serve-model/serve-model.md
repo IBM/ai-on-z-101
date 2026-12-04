@@ -48,9 +48,9 @@ Traditional ML models are served through z/OS-native scoring interfaces or the A
 
 ??? note "Native z/OS scoring · Machine Learning for IBM z/OS<br><span class='accordion-sub'>Your core applications run on z/OS and you need inference integrated directly with CICS transactions, IMS workflows, or REST calls — without containerization.</span>"
 
-    **→ Use [Machine Learning for IBM z/OS (MLz)](../products-tools/ai-platforms.md#mlz).** Machine Learning for IBM z/OS is the primary invocation platform for traditional ML on z/OS. Once the model is imported and deployed in Machine Learning for IBM z/OS, your application calls it using one of its supported invocation methods: ALNSCORE, ALNSRVSC, WOLA, Java, or REST. Machine Learning for IBM z/OS also supports [ONNX](../products-tools/model-formats.md#onnx) models in addition to PMML.
+    **→ Use [Machine Learning for IBM z/OS (MLz)](../products-tools/ai-platforms.md#mlz).** Machine Learning for IBM z/OS is the primary invocation platform for traditional ML models on z/OS. Once a model is imported and deployed, applications can invoke scoring services through supported interfaces, including CICS Channels and Containers, WOLA, Java, and REST APIs. MLz supports [ONNX](../products-tools/model-formats.md#onnx) models in addition to [PMML](../products-tools/model-formats.md#pmml).
 
-    *Common approach:* Import [PMML](../products-tools/model-formats.md#pmml) or [ONNX](../products-tools/model-formats.md#onnx) model into Machine Learning for IBM z/OS → Deploy as a scoring endpoint → Invoke from CICS transactions, IMS workflows, or REST-based application integrations.
+    *Common approach:* Import a supported [PMML](../products-tools/model-formats.md#pmml) or [ONNX](../products-tools/model-formats.md#onnx) model into Machine Learning for IBM z/OS → Deploy it as a scoring endpoint → Invoke inference from CICS transactions using channels and containers, IMS workflows, or REST-based application integrations.
 
 ### Invoking Deep Learning Models and Encoder LLMs (Telum On-Chip Accelerator) { #deep-learning }
 

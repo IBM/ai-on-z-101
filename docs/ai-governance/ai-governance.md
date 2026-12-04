@@ -46,11 +46,11 @@ Start with the governance capabilities available on IBM Z. The tools below suppo
 
 The following tools provide governance capabilities for models on IBM Z. Machine Learning for IBM z/OS Trustworthy AI and TrustyAI run natively on-platform. watsonx.governance and TrustyAI are available both on-platform and off-platform.
 
-??? note "Governance for models on z/OS · Machine Learning for IBM z/OS<br><span class='accordion-sub'>Your models are deployed on z/OS and you need monitoring, explainability, fairness detection, and audit capabilities built into the same platform where models run.</span>"
+??? note "Governance for models on z/OS · Machine Learning for IBM z/OS<br><span class='accordion-sub'>Your models are deployed on z/OS and you need monitoring, explainability, drift detection, and audit capabilities built into the same platform where models run.</span>"
 
-    **→ Use [Machine Learning for IBM z/OS (MLz)](../products-tools/ai-platforms.md#mlz) Trustworthy AI.** Machine Learning for IBM z/OS includes built-in governance capabilities — model monitoring, drift detection, LIME/SHAP explainability, and fairness metrics — all running natively on z/OS without moving data off-platform.
+    **→ Use [Machine Learning for IBM z/OS (MLz)](../products-tools/ai-platforms.md#mlz) Trustworthy AI.** Machine Learning for IBM z/OS includes built-in Trustworthy AI capabilities, including model monitoring, LIME/SHAP explainability, and feature and output drift detection. These capabilities help monitor and evaluate deployed models to support trustworthy AI.
 
-    *Common approach:* Deploy model in Machine Learning for IBM z/OS → Enable monitoring and explainability → Review fairness metrics and drift alerts → Generate audit reports from within z/OS.
+    *Common approach:* Deploy models in Machine Learning for IBM z/OS → Enable monitoring and explainability → Review model explanations and drift evaluations → Use the results to inform model improvement and retraining.
 
 ??? note "Governance for containerized models · Red Hat OpenShift AI · TrustyAI<br><span class='accordion-sub'>Your models are deployed on Red Hat OpenShift AI on Linux on IBM Z and you need bias detection, explainability, and fairness monitoring integrated into your containerized AI platform.</span>"
 

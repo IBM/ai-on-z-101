@@ -72,7 +72,7 @@ Your starting point depends on where your data resides, how much preparation is 
 
     **→ Use the [Python AI Toolkit for IBM z/OS](../products-tools/ai-frameworks.md#python-ai-toolkit).** This toolkit provides a Python runtime and popular data science libraries (NumPy, pandas, scikit-learn, and more) optimized to run natively on z/OS.
 
-    *Common approach:* Use pandas and scikit-learn pipelines to cleanse, transform, and engineer features from Db2 or VSAM data, keeping all processing on-platform without exporting data to an external environment.
+    *Common approach:* Use pandas and scikit-learn pipelines to cleanse, transform, and engineer features from Db2 data, keeping all processing on-platform without exporting data to an external environment.
 
 ??? note "Unified MLOps Platform · Red Hat OpenShift AI<br><span class='accordion-sub'>Multiple teams need shared workspaces, automated pipelines, model management, deployment, and governance across the AI lifecycle.</span>"
 
@@ -88,7 +88,7 @@ Your starting point depends on where your data resides, how much preparation is 
 
 <div class="grid cards clickable-cards" markdown>
 
-- **[Build Models](../build-model/build-model.md)**
+- **[Build & Train Models](../build-model/build-model.md)**
 
     Once your data is prepared and model-ready, the next step is building your model. IBM Z supports traditional machine learning, deep learning, and serving pre-built large language models.
 
